@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="id" class="dark scroll-smooth scroll-pt-24">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fakultas Ekonomi dan Bisnis Universitas Janabadra | Kuliah Bisnis Digital di Jogja</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Cari rekomendasi kampus bisnis terbaik di Jogja? Fakultas Ekonomi dan Bisnis Universitas Janabadra Yogyakarta menawarkan prodi Bisnis Digital, Manajemen, dan Akuntansi.">
+  <meta name="keywords" content="fakultas ekonomi dan bisnis universitas janabadra yogyakarta, kuliah bisnis digital di jogja, biaya kuliah murah di jogja">
+  <meta name="language" content="Indonesian">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'float-delayed': 'float 8s ease-in-out infinite 2s',
+            'morph': 'morphBlob 8s ease-in-out infinite',
+            'draw': 'drawLine 4s ease-out forwards',
+            'pulse-slow': 'pulse-slow 8s infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+              '50%': { transform: 'translateY(-15px) rotate(2deg)' },
+            },
+            morphBlob: {
+              '0%, 100%': { borderRadius: '60% 40% 30% 70% / 60% 30% 70% 40%' },
+              '50%': { borderRadius: '30% 60% 70% 40% / 50% 60% 30% 60%' },
+            },
+            drawLine: {
+              from: { strokeDashoffset: 1000 },
+              to: { strokeDashoffset: 0 },
+            },
+            'pulse-slow': {
+              '0%, 100%': { opacity: 0.4, transform: 'scale(1)' },
+              '50%': { opacity: 0.7, transform: 'scale(1.05)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Custom utility classes */
+    .animate-draw {
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
+    }
+    .animate-morph {
+      transition: border-radius 1s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-[#F0F6FF] dark:bg-[#0A1120] text-slate-800 dark:text-slate-50 font-sans selection:bg-blue-500 selection:text-white transition-colors duration-300 overflow-x-hidden">
+
+  <!--
+  ========================================================================
+  📚 BUKU PANDUAN EDIT KODE (TUTORIAL LENGKAP):
+  ========================================================================
+  Selamat datang! Kode ini sudah didesain agar mudah diedit oleh siapa saja.
+  Gunakan fitur PENCARIAN di komputer Anda:
+  - Windows: Tekan tombol [CTRL] + [F]
+  - Mac: Tekan tombol [CMD] + [F]
+  
+  Ketik KATA KUNCI di bawah ini untuk langsung melompat ke bagian yang ingin diedit:
+
+  Ketik: [TUTORIAL-NAVIGASI] -> Edit menu atas (Prodi, Fasilitas, dll)
+  Ketik: [TUTORIAL-HERO]     -> Edit teks sambutan utama dan foto gedung besar
+  Ketik: [TUTORIAL-FAKTA]    -> Edit 4 kotak angka statistik (Pusat Kota, Alumni)
+  Ketik: [TUTORIAL-FASILITAS]-> Edit foto dan teks fasilitas (Lab, Perpus, dll)
+  Ketik: [TUTORIAL-DOSEN]    -> Edit nama, jabatan, dan foto dosen
+  Ketik: [TUTORIAL-PRODI]    -> Edit nama jurusan dan prospek kerjanya
+  Ketik: [TUTORIAL-ALUMNI]   -> Edit nama alumni dan kata-kata testimoninya
+  Ketik: [TUTORIAL-FAQ]      -> Edit pertanyaan dan jawaban yang sering diajukan
+  Ketik: [TUTORIAL-FOOTER]   -> Edit alamat kampus, nomor telepon, dan email
+  Ketik: [TUTORIAL-WA]       -> Edit nomor tujuan tombol WhatsApp melayang
+  
+  📁 ATURAN MENGGANTI FOTO:
+  1. Letakkan semua foto JPG Anda persis di sebelah/satu tempat dengan file 'index.html' ini.
+  2. Ganti tulisan src="nama-foto-lama.jpg" menjadi src="nama-foto-baru.jpg"
+  ========================================================================
+  -->
+
+  <!-- GLOBAL BACKGROUND GURATAN (STROKES ESTETIK) -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <svg class="absolute w-full h-full transition-opacity duration-500 opacity-[0.08] text-blue-600 dark:opacity-[0.15] dark:text-sky-400" viewBox="0 0 100 100" preserveAspectRatio="none">
+       <path d="M0,20 Q25,0 50,20 T100,20" fill="none" stroke="currentColor" stroke-width="0.4" class="animate-draw" />
+       <path d="M0,40 Q25,20 50,40 T100,40" fill="none" stroke="currentColor" stroke-width="0.3" class="animate-draw" style="animation-delay: 0.5s;" />
+       <path d="M0,60 Q25,80 50,60 T100,60" fill="none" stroke="currentColor" stroke-width="0.5" class="animate-draw" style="animation-delay: 1s;" />
+       <path d="M0,80 Q25,100 50,80 T100,80" fill="none" stroke="currentColor" stroke-width="0.4" class="animate-draw" style="animation-delay: 1.5s;" />
+    </svg>
+  </div>
+
+  <!-- 
+  ======================================================================
+  [TUTORIAL-NAVIGASI] - MENU ATAS
+  - Cara ubah teks menu: Ganti tulisan putih (contoh: "Prodi", "Fasilitas") di antara tag <a>...</a>
+  - Cara ubah link tujuan: Ganti tulisan di dalam href="..."
+  ====================================================================== 
+  -->
+  <header>
+    <nav class="fixed w-full z-50 top-0 backdrop-blur-xl transition-all duration-300 border-b bg-white/90 border-blue-100 shadow-sm dark:bg-[#0A1120]/80 dark:border-blue-900/50" aria-label="Main Navigation">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <div class="flex items-center gap-3 relative z-50">
+            <div class="hidden sm:flex w-10 h-10 rounded-lg bg-gradient-to-tr from-blue-700 to-sky-500 items-center justify-center font-bold text-white text-xl shadow-md">UJB</div>
+            <div class="font-bold tracking-tight flex flex-col justify-center text-slate-900 dark:text-white">
+              <span class="text-sm md:text-base leading-tight">Fakultas Ekonomi dan Bisnis</span>
+              <span class="text-blue-600 text-xs md:text-sm">Universitas Janabadra</span>
+            </div>
+          </div>
+          
+          <div class="hidden lg:flex items-center space-x-6">
+            <!-- CONTOH EDIT: Ganti "Prodi" menjadi "Jurusan" -->
+            <a href="#prodi" class="text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-600 transition-colors">Prodi</a>
+            <a href="#fasilitas" class="text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-600 transition-colors">Fasilitas</a>
+            <a href="#dosen" class="text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-600 transition-colors">Dosen</a>
+            <a href="#alumni" class="text-sm font-semibold text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-600 transition-colors">Alumni</a>
+            
+            <button class="theme-toggle p-2 rounded-md transition-colors bg-blue-50 text-blue-600 hover:bg-blue-100 dark:bg-slate-800 dark:text-blue-300 dark:hover:bg-slate-700">
+              <i data-lucide="sun" class="w-[18px] h-[18px] hidden dark:block"></i>
+              <i data-lucide="moon" class="w-[18px] h-[18px] block dark:hidden"></i>
+            </button>
+            <a href="https://pmb.janabadra.ac.id/" target="_blank" rel="noreferrer" class="px-5 py-2.5 bg-gradient-to-r from-blue-600 to-sky-500 text-white font-semibold rounded-md hover:from-blue-700 hover:to-sky-600 transition-all shadow-sm">
+              Daftar Sekarang
+            </a>
+          </div>
+
+          <div class="lg:hidden flex items-center gap-3 relative z-50">
+            <button class="theme-toggle p-2 rounded-md bg-blue-50 text-blue-600 dark:bg-slate-800 dark:text-blue-300">
+              <i data-lucide="sun" class="w-[18px] h-[18px] hidden dark:block"></i>
+              <i data-lucide="moon" class="w-[18px] h-[18px] block dark:hidden"></i>
+            </button>
+            <button id="menu-btn" class="p-2 rounded-md text-slate-700 dark:text-slate-300">
+              <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6 block"></i>
+              <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Mobile -->
+      <div id="mobile-menu" class="lg:hidden fixed inset-0 top-0 left-0 w-full h-screen bg-white/98 dark:bg-[#0A1120]/98 backdrop-blur-2xl transform transition-transform duration-300 flex flex-col justify-center items-center space-y-6 -translate-y-full opacity-0 z-40">
+         <!-- EDIT MENU HP DI SINI -->
+         <a href="#prodi" class="mobile-link text-xl font-bold text-slate-900 dark:text-white">Program Studi</a>
+         <a href="#fasilitas" class="mobile-link text-xl font-bold text-slate-900 dark:text-white">Fasilitas</a>
+         <a href="#dosen" class="mobile-link text-xl font-bold text-slate-900 dark:text-white">Profil Dosen</a>
+         <a href="#faq" class="mobile-link text-xl font-bold text-slate-900 dark:text-white">FAQ</a>
+         <!-- CONTOH EDIT LINK WA: Ganti href="https://pmb..." dengan link WA pendaftaran -->
+         <a href="https://pmb.janabadra.ac.id/" target="_blank" rel="noreferrer" class="px-10 py-3 mt-4 text-lg font-semibold text-white bg-gradient-to-r from-blue-600 to-sky-500 rounded-md">Daftar Sekarang</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 
+    ======================================================================
+    [TUTORIAL-HERO] - BAGIAN HERO (FOTO DAN TEKS UTAMA KAMPUS)
+    - Judul Besar: Cari tag <h1>...</h1> dan ganti teks di dalamnya.
+    - Paragraf Cerita: Cari tag <p>...</p> di bawah judul dan ganti ceritanya.
+    - Foto Besar: Cari tag <img> dan ganti nama file di bagian src="..."
+    ====================================================================== 
+    -->
+    <section id="beranda" class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
+      <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+        <div class="absolute top-0 left-0 w-64 md:w-[400px] h-64 md:h-[400px] rounded-full filter blur-[100px] animate-pulse-slow bg-blue-400/20 dark:bg-blue-600/30"></div>
+        <div class="absolute bottom-10 right-0 w-64 md:w-[350px] h-64 md:h-[350px] rounded-full filter blur-[90px] animate-pulse-slow bg-indigo-400/20 dark:bg-indigo-500/25" style="animation-delay: 2s;"></div>
+        <div class="absolute top-1/2 left-1/3 w-48 h-48 rounded-full filter blur-[70px] animate-pulse-slow bg-sky-400/20 dark:bg-teal-500/20" style="animation-delay: 4s;"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+          <div class="text-center lg:text-left order-2 lg:order-1">
+            
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border mb-8 shadow-sm backdrop-blur-sm animate-float bg-blue-50 border-blue-200 dark:bg-blue-900/30 dark:border-blue-800">
+              <i data-lucide="landmark" class="w-4 h-4 text-blue-500"></i>
+              <!-- EDIT LABEL KECIL DI ATAS JUDUL -->
+              <span class="text-xs md:text-sm font-semibold text-blue-800 dark:text-blue-200">
+                Kampus Bisnis Terfavorit di Yogyakarta
+              </span>
+            </div>
+            
+            <!-- EDIT JUDUL BESAR DI SINI (<br /> digunakan untuk membuat baris baru/enter) -->
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight text-balance text-slate-900 dark:text-white">
+              Kuliah di Jogja, <br />
+              Di pusat kota dan dekat tempat hits yang kece, <br />
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500 dark:from-blue-400 dark:to-cyan-400">Biaya Ramah Kantong. Yuk, Mampir!</span>
+            </h1>
+            
+            <!-- EDIT PARAGRAF CERITA DI SINI (Gunakan <strong>...</strong> untuk menebalkan teks) -->
+            <p class="mt-4 md:mt-6 text-base md:text-lg max-w-2xl mx-auto lg:mx-0 mb-8 md:mb-10 leading-relaxed text-balance text-slate-600 dark:text-slate-400 text-left sm:text-center lg:text-left">
+              Buat lo yang lagi nyari kampus di Yogyakarta, pengen kuliah yang relevan sama zaman sekarang, tapi gak mau bikin dompet jebol… tenang. Ada <strong>FEB Universitas Janabadra</strong>.<br/><br/>
+              Bukan kampus baru. Udah ada sejak 1958. Tapi jangan bayangin yang kuno-kuno ya. Karena 2020 lalu, fakultas ekonomi kami resmi berganti nama jadi Fakultas Ekonomi dan Bisnis. Dan sekarang kami punya <strong class="text-slate-900 dark:text-white">prodi Bisnis Digital</strong> yang lagi hits banget.<br/><br/>
+              Lokasinya? Di jantung kota Jogja. 5 menit dari Stasiun Tugu. Deket Malioboro. Jadi abis kuliah bisa langsung nongkrong atau hunting konten.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a href="https://pmb.janabadra.ac.id/" target="_blank" rel="noreferrer" class="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-r from-blue-600 to-sky-500 text-white font-semibold rounded-md hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] transition-all hover:-translate-y-1 flex items-center justify-center gap-2">
+                Informasi Pendaftaran <i data-lucide="chevron-right" class="w-[18px] h-[18px]"></i>
+              </a>
+              <a href="#prodi" class="w-full sm:w-auto px-8 py-3.5 font-semibold rounded-md border transition-colors text-center backdrop-blur-sm bg-white/80 text-slate-800 border-slate-300 hover:bg-slate-50 dark:bg-slate-900/50 dark:text-white dark:border-slate-700 dark:hover:bg-slate-800">
+                Eksplorasi Prodi
+              </a>
+            </div>
+          </div>
+
+          <div class="order-1 lg:order-2 relative w-full max-w-md sm:max-w-lg mx-auto lg:max-w-none flex justify-center items-center py-6 md:py-10">
+            <div class="relative w-full aspect-square overflow-hidden animate-morph border-4 shadow-2xl border-white dark:border-blue-500/50">
+              
+              <!-- 
+              [TUTORIAL-FOTO-HERO]:
+              Ganti tulisan hero-gedung.jpg sesuai nama file foto utama Anda.
+              -->
+              <img 
+                src="hero-gedung.jpg"
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=80';" 
+                alt="Gedung Kampus Fakultas Ekonomi dan Bisnis" 
+                class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-1000"
+              />
+
+              <div class="absolute inset-0 bg-gradient-to-t opacity-70 from-blue-900/30 dark:from-[#0A1120]"></div>
+            </div>
+
+            <!-- Kotak Info (Melayang di Foto) -->
+            <div class="absolute bottom-0 sm:bottom-4 left-0 sm:-left-8 p-4 sm:p-5 rounded-2xl backdrop-blur-xl border flex items-center gap-3 sm:gap-4 shadow-2xl animate-float-delayed z-20 bg-white/95 border-blue-100 dark:bg-[#0F172A]/90 dark:border-blue-500/40">
+              <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-blue-500 to-sky-400 rounded-xl flex items-center justify-center shrink-0 shadow-inner">
+                <i data-lucide="award" class="w-5 h-5 text-white"></i>
+              </div>
+              <div>
+                <!-- EDIT TEKS KOTAK MELAYANG DI SINI -->
+                <p class="font-bold text-xs sm:text-sm md:text-base text-slate-900 dark:text-white">Akreditasi Institusi: Unggul</p>
+                <p class="text-[10px] sm:text-xs font-medium text-slate-600 dark:text-slate-400">Mencetak Lulusan Kompeten</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+    ======================================================================
+    [TUTORIAL-FAKTA] - STATISTIK DAN KEUNGGULAN (4 KOTAK)
+    - Cari tag <span> yang berisi angka atau teks tebal, lalu ganti.
+    - Cari tag <span> di bawahnya untuk mengganti penjelasan kecilnya.
+    ====================================================================== 
+    -->
+    <section aria-label="Fakta" class="border-y relative z-10 bg-white border-blue-100 dark:bg-[#0E172A] dark:border-indigo-900/50">
+      <div class="max-w-7xl mx-auto px-4 py-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 text-center divide-x-0 md:divide-x divide-slate-200 dark:divide-blue-900/30">
+          <!-- Kotak 1 -->
+          <div class="flex flex-col items-center gap-3 px-2">
+            <div class="p-3 rounded-xl bg-blue-50 dark:bg-blue-900/30"><i data-lucide="map-pin" class="w-6 h-6 text-blue-500"></i></div>
+            <div>
+              <span class="block font-bold text-lg md:text-xl text-slate-900 dark:text-white">Pusat Kota</span>
+              <span class="text-xs font-medium text-slate-600 dark:text-slate-400">Lokasi Strategis Jogja</span>
+            </div>
+          </div>
+          <!-- Kotak 2 -->
+          <div class="flex flex-col items-center gap-3 px-2">
+            <div class="p-3 rounded-xl bg-sky-50 dark:bg-sky-900/30"><i data-lucide="users" class="w-6 h-6 text-sky-400"></i></div>
+            <div>
+              <span class="block font-bold text-lg md:text-xl text-slate-900 dark:text-white">10.000+</span>
+              <span class="text-xs font-medium text-slate-600 dark:text-slate-400">Alumni Sukses</span>
+            </div>
+          </div>
+          <!-- Kotak 3 -->
+          <div class="flex flex-col items-center gap-3 px-2">
+            <div class="p-3 rounded-xl bg-cyan-50 dark:bg-cyan-900/30"><i data-lucide="dollar-sign" class="w-6 h-6 text-cyan-400"></i></div>
+            <div>
+              <span class="block font-bold text-lg md:text-xl text-slate-900 dark:text-white">Bisa Dicicil</span>
+              <span class="text-xs font-medium text-slate-600 dark:text-slate-400">Biaya Terjangkau</span>
+            </div>
+          </div>
+          <!-- Kotak 4 -->
+          <div class="flex flex-col items-center gap-3 px-2">
+            <div class="p-3 rounded-xl bg-indigo-50 dark:bg-indigo-900/30"><i data-lucide="briefcase" class="w-6 h-6 text-indigo-400"></i></div>
+            <div>
+              <span class="block font-bold text-lg md:text-xl text-slate-900 dark:text-white">50+ Mitra</span>
+              <span class="text-xs font-medium text-slate-600 dark:text-slate-400">Peluang Magang Kerja</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+    ======================================================================
+    [TUTORIAL-FASILITAS] - DAFTAR FASILITAS KAMPUS
+    - Ubah foto fasilitas di dalam src="..."
+    - Ubah Nama Fasilitas di dalam tag <h4>...</h4>
+    - Ubah Deskripsi Fasilitas di dalam tag <p>...</p> di bawah <h4>
+    ====================================================================== 
+    -->
+    <section id="fasilitas" class="py-20 md:py-24 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 md:mb-16">
+          <!-- EDIT JUDUL SEKSI FASILITAS -->
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-900 dark:text-white">Fasilitas Kampus Modern</h2>
+          <p class="max-w-2xl mx-auto text-sm md:text-base text-balance text-slate-600 dark:text-slate-400">
+            Menjawab kebutuhan Gen Z, kami mendesain ekosistem belajar yang sangat nyaman, kondusif, dan dilengkapi teknologi terkini untuk menunjang kreativitas.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Card Fasilitas 1 -->
+          <div class="rounded-2xl overflow-hidden border transition-all duration-300 group hover:-translate-y-2 bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="h-48 overflow-hidden relative">
+              <!-- EDIT FOTO FASILITAS 1 DI SINI -->
+              <img 
+                src="fasilitas-lab.jpg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=600&q=80';" 
+                alt="Laboratorium Komputer" loading="lazy" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" 
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent dark:from-[#0E172A] dark:opacity-90"></div>
+              <div class="absolute bottom-4 left-4 w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white shadow-lg"><i data-lucide="laptop" class="w-5 h-5"></i></div>
+            </div>
+            <div class="p-5">
+              <!-- EDIT NAMA FASILITAS 1 DI SINI -->
+              <h4 class="text-lg font-bold mb-2 text-slate-900 dark:text-white">Laboratorium Komputer</h4>
+              <!-- EDIT DESKRIPSI FASILITAS 1 DI SINI -->
+              <p class="text-xs md:text-sm leading-relaxed text-slate-600 dark:text-slate-400">Fasilitas PC spesifikasi tinggi untuk praktik e-commerce, desain, dan simulasi bisnis digital.</p>
+            </div>
+          </div>
+
+          <!-- Card Fasilitas 2 -->
+          <div class="rounded-2xl overflow-hidden border transition-all duration-300 group hover:-translate-y-2 bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="h-48 overflow-hidden relative">
+              <!-- EDIT FOTO FASILITAS 2 DI SINI -->
+              <img 
+                src="fasilitas-coworking.jpg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?auto=format&fit=crop&w=600&q=80';" 
+                alt="Co-Working Space" loading="lazy" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" 
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent dark:from-[#0E172A] dark:opacity-90"></div>
+              <div class="absolute bottom-4 left-4 w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white shadow-lg"><i data-lucide="coffee" class="w-5 h-5"></i></div>
+            </div>
+            <div class="p-5">
+              <!-- EDIT NAMA FASILITAS 2 DI SINI -->
+              <h4 class="text-lg font-bold mb-2 text-slate-900 dark:text-white">Co-Working Space</h4>
+              <!-- EDIT DESKRIPSI FASILITAS 2 DI SINI -->
+              <p class="text-xs md:text-sm leading-relaxed text-slate-600 dark:text-slate-400">Area diskusi mahasiswa terbuka dengan WiFi cepat, dirancang untuk kerja kelompok dan nongkrong produktif.</p>
+            </div>
+          </div>
+
+          <!-- Card Fasilitas 3 -->
+          <div class="rounded-2xl overflow-hidden border transition-all duration-300 group hover:-translate-y-2 bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="h-48 overflow-hidden relative">
+              <!-- EDIT FOTO FASILITAS 3 DI SINI -->
+              <img 
+                src="fasilitas-perpus.jpg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=600&q=80';" 
+                alt="Perpustakaan Digital" loading="lazy" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" 
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent dark:from-[#0E172A] dark:opacity-90"></div>
+              <div class="absolute bottom-4 left-4 w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white shadow-lg"><i data-lucide="book-open" class="w-5 h-5"></i></div>
+            </div>
+            <div class="p-5">
+              <!-- EDIT NAMA FASILITAS 3 DI SINI -->
+              <h4 class="text-lg font-bold mb-2 text-slate-900 dark:text-white">Perpustakaan Digital</h4>
+              <!-- EDIT DESKRIPSI FASILITAS 3 DI SINI -->
+              <p class="text-xs md:text-sm leading-relaxed text-slate-600 dark:text-slate-400">Akses ribuan e-book, jurnal internasional, dan buku cetak di ruang baca yang hening dan nyaman.</p>
+            </div>
+          </div>
+
+          <!-- Card Fasilitas 4 -->
+          <div class="rounded-2xl overflow-hidden border transition-all duration-300 group hover:-translate-y-2 bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="h-48 overflow-hidden relative">
+              <!-- EDIT FOTO FASILITAS 4 DI SINI -->
+              <img 
+                src="fasilitas-kelas.jpg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=80';" 
+                alt="Ruang Kelas Interaktif" loading="lazy" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" 
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent dark:from-[#0E172A] dark:opacity-90"></div>
+              <div class="absolute bottom-4 left-4 w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white shadow-lg"><i data-lucide="building-2" class="w-5 h-5"></i></div>
+            </div>
+            <div class="p-5">
+              <!-- EDIT NAMA FASILITAS 4 DI SINI -->
+              <h4 class="text-lg font-bold mb-2 text-slate-900 dark:text-white">Ruang Kelas Interaktif</h4>
+              <!-- EDIT DESKRIPSI FASILITAS 4 DI SINI -->
+              <p class="text-xs md:text-sm leading-relaxed text-slate-600 dark:text-slate-400">Ruang kelas modern ber-AC dengan proyektor cerdas dan sistem audio visual terintegrasi.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+    ======================================================================
+    [TUTORIAL-DOSEN] - PROFIL DOSEN DAN PIMPINAN
+    - Cari src="..." untuk mengganti foto dosen (pastikan foto persegi/1:1)
+    - Cari <h4>...</h4> untuk mengganti Nama Dosen
+    - Cari <p>...</p> di bawah <h4> untuk mengganti Jabatan Dosen
+    ====================================================================== 
+    -->
+    <section id="dosen" class="py-20 md:py-24 border-y relative overflow-hidden bg-white border-blue-100 dark:bg-[#0E172A] dark:border-indigo-900/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-12 md:mb-16">
+          <!-- EDIT JUDUL SEKSI DOSEN -->
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-900 dark:text-white">Belajar Langsung dari Ahlinya</h2>
+          <p class="max-w-2xl mx-auto text-sm md:text-base text-balance text-slate-600 dark:text-slate-400">
+            Kredibilitas pendidikan kami dibangun oleh akademisi unggulan dan praktisi bisnis nyata yang siap membimbing kesuksesan Anda secara langsung.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+          <!-- Dosen 1 -->
+          <div class="rounded-3xl p-6 md:p-8 border text-center transition-all duration-300 hover:shadow-lg bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="w-28 h-28 mx-auto rounded-full overflow-hidden mb-5 border-4 shadow-md border-blue-100 dark:border-indigo-900/50">
+              <!-- EDIT FOTO DOSEN 1 -->
+              <img 
+                src="dosen-budi.jpg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80';" 
+                alt="Dr. Budi Mulyana, S.E., M.Si." loading="lazy" class="w-full h-full object-cover transform hover:scale-105 transition-transform" 
+              />
+            </div>
+            <!-- EDIT NAMA DOSEN 1 -->
+            <h4 class="text-lg md:text-xl font-bold leading-tight text-slate-900 dark:text-white">Dr. Budi Mulyana, S.E., M.Si.</h4>
+            <!-- EDIT JABATAN DOSEN 1 -->
+            <p class="text-xs md:text-sm font-semibold mt-2 text-blue-600 dark:text-sky-400">Dekan Fakultas Ekonomi & Bisnis</p>
+          </div>
+          
+          <!-- Dosen 2 -->
+          <div class="rounded-3xl p-6 md:p-8 border text-center transition-all duration-300 hover:shadow-lg bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="w-28 h-28 mx-auto rounded-full overflow-hidden mb-5 border-4 shadow-md border-blue-100 dark:border-indigo-900/50">
+              <!-- EDIT FOTO DOSEN 2 -->
+              <img 
+                src="dosen-siti.jpg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80';" 
+                alt="Siti Nurhaliza, M.Ak., CPA." loading="lazy" class="w-full h-full object-cover transform hover:scale-105 transition-transform" 
+              />
+            </div>
+            <!-- EDIT NAMA DOSEN 2 -->
+            <h4 class="text-lg md:text-xl font-bold leading-tight text-slate-900 dark:text-white">Siti Nurhaliza, M.Ak., CPA.</h4>
+            <!-- EDIT JABATAN DOSEN 2 -->
+            <p class="text-xs md:text-sm font-semibold mt-2 text-blue-600 dark:text-sky-400">Dosen & Praktisi Akuntansi Senior</p>
+          </div>
+          
+          <!-- Dosen 3 -->
+          <div class="rounded-3xl p-6 md:p-8 border text-center transition-all duration-300 hover:shadow-lg bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="w-28 h-28 mx-auto rounded-full overflow-hidden mb-5 border-4 shadow-md border-blue-100 dark:border-indigo-900/50">
+              <!-- EDIT FOTO DOSEN 3 -->
+              <img 
+                src="dosen-reza.jpg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80';" 
+                alt="Reza Rahardian, M.B.A." loading="lazy" class="w-full h-full object-cover transform hover:scale-105 transition-transform" 
+              />
+            </div>
+            <!-- EDIT NAMA DOSEN 3 -->
+            <h4 class="text-lg md:text-xl font-bold leading-tight text-slate-900 dark:text-white">Reza Rahardian, M.B.A.</h4>
+            <!-- EDIT JABATAN DOSEN 3 -->
+            <p class="text-xs md:text-sm font-semibold mt-2 text-blue-600 dark:text-sky-400">Pakar Bisnis Digital & Startup Founder</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+    ======================================================================
+    [TUTORIAL-PRODI] - PILIHAN PROGRAM STUDI
+    - Cari <h3>...</h3> untuk mengganti Nama Jurusan / Prodi
+    - Cari <p>...</p> di bawah <h3> untuk mengganti Deskripsi Jurusan
+    - Khusus Bisnis Digital, ada daftar (<li>) untuk mengedit prospek kerja
+    ====================================================================== 
+    -->
+    <section id="prodi" class="py-20 md:py-24 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 md:mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-900 dark:text-white">Pilihan Program Studi</h2>
+          <p class="max-w-2xl mx-auto text-sm md:text-base text-balance text-slate-600 dark:text-slate-400">Program studi Fakultas Ekonomi dan Bisnis Universitas Janabadra disusun spesifik menjawab kebutuhan profesi di era digital masa depan.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- KARTU PRODI 1: Bisnis Digital -->
+          <article class="sm:col-span-2 lg:col-span-2 relative p-6 md:p-8 rounded-3xl border transition-all duration-300 flex flex-col justify-between shadow-[0_20px_40px_rgba(59,130,246,0.15)] dark:shadow-[0_0_30px_rgba(59,130,246,0.2)] bg-white border-blue-200 dark:bg-[#0E152A] dark:border-blue-500/40">
+            <div class="absolute top-6 right-6 bg-gradient-to-r from-blue-500 to-cyan-500 text-white text-[10px] md:text-xs font-bold px-4 py-1.5 rounded-full shadow-md">PROGRAM TERBARU</div>
+            <div class="relative z-10">
+              <div class="w-14 h-14 rounded-xl flex items-center justify-center mb-6 border bg-blue-50 border-blue-100 dark:bg-blue-900/40 dark:border-blue-500/30">
+                <i data-lucide="monitor" class="w-7 h-7 text-blue-400"></i>
+              </div>
+              <!-- EDIT NAMA PRODI 1 -->
+              <h3 class="text-2xl md:text-3xl font-bold mb-3 text-slate-900 dark:text-white">Bisnis Digital (S1)</h3>
+              <!-- EDIT DESKRIPSI PRODI 1 -->
+              <p class="mb-6 leading-relaxed text-sm md:text-base text-balance text-slate-600 dark:text-slate-400">
+                Mencari tempat kuliah e-commerce dan digital marketing di Jogja? Program S1 Bisnis Digital ini mengajarkan Data Analytics dan strategi mendirikan Startup teknologi.
+              </p>
+            </div>
+            <div class="pt-6 border-t relative z-10 border-blue-50 dark:border-indigo-900/40">
+              <p class="text-xs md:text-sm font-semibold text-blue-500 uppercase tracking-wider mb-3">Prospek Karier Lulusan:</p>
+              <ul class="text-xs md:text-sm grid grid-cols-2 gap-2 md:gap-3 font-medium text-slate-700 dark:text-blue-100">
+                <!-- EDIT PROSPEK KERJA DI SINI -->
+                <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-blue-400"></i> Startup Founder</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-blue-400"></i> Digital Marketer</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-blue-400"></i> E-commerce</li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-blue-400"></i> Data Analyst</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- KARTU PRODI 2: Manajemen -->
+          <article class="rounded-3xl p-6 md:p-8 border transition-all duration-300 flex flex-col bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-6 bg-sky-50 dark:bg-sky-900/40"><i data-lucide="trending-up" class="w-6 h-6 text-sky-400"></i></div>
+            <!-- EDIT NAMA PRODI 2 -->
+            <h3 class="text-xl md:text-2xl font-bold mb-3 text-slate-900 dark:text-white">Manajemen (S1)</h3>
+            <!-- EDIT DESKRIPSI PRODI 2 -->
+            <p class="text-xs md:text-sm leading-relaxed mb-6 flex-grow text-slate-600 dark:text-slate-400">Mencetak Anda menjadi manajer korporasi, eksekutif bisnis, dan entrepreneur handal di pasar global.</p>
+            <div class="inline-block px-3 py-1.5 text-[10px] md:text-xs font-semibold rounded-md border w-max bg-blue-50 text-blue-700 border-blue-100 dark:bg-indigo-900/40 dark:text-blue-300 dark:border-indigo-800/50">Akreditasi: Baik Sekali</div>
+          </article>
+
+          <!-- KARTU PRODI 3: Akuntansi -->
+          <article class="rounded-3xl p-6 md:p-8 border transition-all duration-300 flex flex-col bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-6 bg-cyan-50 dark:bg-cyan-900/40"><i data-lucide="dollar-sign" class="w-6 h-6 text-cyan-400"></i></div>
+            <!-- EDIT NAMA PRODI 3 -->
+            <h3 class="text-xl md:text-2xl font-bold mb-3 text-slate-900 dark:text-white">Akuntansi (S1)</h3>
+            <!-- EDIT DESKRIPSI PRODI 3 -->
+            <p class="text-xs md:text-sm leading-relaxed mb-6 flex-grow text-slate-600 dark:text-slate-400">Mempersiapkan tenaga ahli auditor, konsultan pajak, dan analis keuangan dengan prospek kerja pasti.</p>
+            <div class="inline-block px-3 py-1.5 text-[10px] md:text-xs font-semibold rounded-md border w-max bg-blue-50 text-blue-700 border-blue-100 dark:bg-indigo-900/40 dark:text-blue-300 dark:border-indigo-800/50">Akreditasi: Baik Sekali</div>
+          </article>
+
+          <!-- KARTU PRODI 4: Eko Pembangunan -->
+          <article class="rounded-3xl p-6 md:p-8 border transition-all duration-300 flex flex-col bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-6 bg-indigo-50 dark:bg-indigo-900/40"><i data-lucide="map-pin" class="w-6 h-6 text-indigo-400"></i></div>
+            <!-- EDIT NAMA PRODI 4 -->
+            <h3 class="text-lg md:text-xl font-bold mb-3 text-slate-900 dark:text-white">Eko. Pembangunan (S1)</h3>
+            <!-- EDIT DESKRIPSI PRODI 4 -->
+            <p class="text-xs md:text-sm leading-relaxed mb-6 flex-grow text-slate-600 dark:text-slate-400">Dinamika ekonomi regional, UMKM, dan penyusunan strategi kebijakan daerah.</p>
+            <div class="inline-block px-3 py-1.5 text-[10px] md:text-xs font-semibold rounded-md border w-max bg-blue-50 text-blue-700 border-blue-100 dark:bg-indigo-900/40 dark:text-blue-300 dark:border-indigo-800/50">Akreditasi: Baik Sekali</div>
+          </article>
+
+          <!-- KARTU PRODI 5: Magister -->
+          <article class="rounded-3xl p-6 md:p-8 border transition-all duration-300 flex flex-col sm:col-span-2 lg:col-span-1 bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-6 bg-blue-100 dark:bg-blue-800/50"><i data-lucide="graduation-cap" class="w-6 h-6 text-blue-400"></i></div>
+            <!-- EDIT NAMA PRODI 5 -->
+            <h3 class="text-lg md:text-xl font-bold mb-3 text-slate-900 dark:text-white">Magister (S2)</h3>
+            <!-- EDIT DESKRIPSI PRODI 5 -->
+            <p class="text-xs md:text-sm leading-relaxed mb-6 flex-grow text-slate-600 dark:text-slate-400">Pendidikan lanjutan eksekutif untuk mengasah analisis strategis manajemen perusahaan.</p>
+            <div class="inline-block px-3 py-1.5 text-[10px] md:text-xs font-semibold rounded-md border w-max bg-blue-50 text-blue-700 border-blue-100 dark:bg-indigo-900/40 dark:text-blue-300 dark:border-indigo-800/50">Akreditasi: Baik Sekali</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+    ======================================================================
+    [TUTORIAL-ALUMNI] - TESTIMONI ALUMNI
+    - Cari bagian <div class="w-12 h-12...">...</div> untuk edit INISIAL HURUF di kotak bulat
+    - Cari <h4>...</h4> untuk edit Nama Alumni
+    - Cari <p class="text-[10px]..."> untuk edit Jabatan Alumni
+    - Cari <p class="text-xs sm:text-sm..."> untuk edit Kata Testimoni
+    ====================================================================== 
+    -->
+    <section id="alumni" class="py-20 md:py-24 relative overflow-hidden transition-colors border-t border-blue-900/20">
+      <div class="absolute top-0 right-0 w-96 md:w-[600px] h-96 md:h-[600px] rounded-full filter blur-[100px] pointer-events-none bg-blue-300/20 dark:bg-indigo-600/20"></div>
+      <div class="absolute bottom-0 left-0 w-64 md:w-[400px] h-64 md:h-[400px] rounded-full filter blur-[80px] pointer-events-none bg-sky-200/30 dark:bg-sky-500/15"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-12 md:mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-900 dark:text-white">Prospek Kerja & Jejak Alumni</h2>
+          <p class="max-w-2xl mx-auto text-sm md:text-base text-balance text-slate-600 dark:text-slate-400">Tingginya persentase serapan kerja lulusan FEB Universitas Janabadra di perusahaan besar nasional hingga startup digital.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Alumni 1 -->
+          <div class="relative p-6 md:p-8 rounded-3xl border transition-all duration-300 flex flex-col bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="flex items-center gap-4 mb-5">
+              <!-- EDIT INISIAL HURUF DI SINI ("D") -->
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold text-lg shrink-0 shadow-lg">D</div>
+              <div>
+                <!-- EDIT NAMA ALUMNI DI SINI -->
+                <h4 class="font-bold text-sm md:text-base leading-tight text-slate-900 dark:text-white">Dimas Noviar A., S.E.</h4>
+                <!-- EDIT JABATAN ALUMNI DI SINI -->
+                <p class="text-[10px] sm:text-xs font-semibold mt-0.5 text-blue-600 dark:text-sky-400">Founder Sujud Global Media</p>
+              </div>
+            </div>
+            <!-- EDIT KATA TESTIMONI DI SINI -->
+            <p class="text-xs sm:text-sm leading-relaxed italic flex-grow text-slate-600 dark:text-slate-400">"Produk sajadah saya diekspor ke berbagai negara. Fakultas Ekonomi dan Bisnis Universitas Janabadra membentuk mental startup founder sejati di dalam diri saya."</p>
+          </div>
+          
+          <!-- Alumni 2 -->
+          <div class="relative p-6 md:p-8 rounded-3xl border transition-all duration-300 flex flex-col bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="flex items-center gap-4 mb-5">
+              <!-- EDIT INISIAL HURUF DI SINI ("R") -->
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-sky-500 to-blue-600 flex items-center justify-center text-white font-bold text-lg shrink-0 shadow-lg">R</div>
+              <div>
+                <!-- EDIT NAMA ALUMNI DI SINI -->
+                <h4 class="font-bold text-sm md:text-base leading-tight text-slate-900 dark:text-white">Rina Melati, S.Ak.</h4>
+                <!-- EDIT JABATAN ALUMNI DI SINI -->
+                <p class="text-[10px] sm:text-xs font-semibold mt-0.5 text-blue-600 dark:text-sky-400">Senior Auditor di KAP Multinasional</p>
+              </div>
+            </div>
+            <!-- EDIT KATA TESTIMONI DI SINI -->
+            <p class="text-xs sm:text-sm leading-relaxed italic flex-grow text-slate-600 dark:text-slate-400">"Dosen praktisi di program studi Akuntansi Fakultas Ekonomi dan Bisnis benar-benar membekali saya dengan skill audit riil yang langsung terpakai di dunia kerja."</p>
+          </div>
+          
+          <!-- Alumni 3 -->
+          <div class="relative p-6 md:p-8 rounded-3xl border transition-all duration-300 flex flex-col bg-white border-blue-100 shadow-[0_4px_20px_rgba(37,99,235,0.05)] hover:shadow-[0_10px_30px_rgba(37,99,235,0.1)] hover:border-blue-300 dark:bg-[#0F172A]/70 dark:border-indigo-900/40 dark:hover:border-sky-500/50 dark:backdrop-blur-md">
+            <div class="flex items-center gap-4 mb-5">
+              <!-- EDIT INISIAL HURUF DI SINI ("B") -->
+              <div class="w-12 h-12 rounded-full bg-gradient-to-br from-indigo-500 to-cyan-500 flex items-center justify-center text-white font-bold text-lg shrink-0 shadow-lg">B</div>
+              <div>
+                <!-- EDIT NAMA ALUMNI DI SINI -->
+                <h4 class="font-bold text-sm md:text-base leading-tight text-slate-900 dark:text-white">Budi Santoso, S.E., M.M.</h4>
+                <!-- EDIT JABATAN ALUMNI DI SINI -->
+                <p class="text-[10px] sm:text-xs font-semibold mt-0.5 text-blue-600 dark:text-sky-400">VP of Marketing Startup Tech</p>
+              </div>
+            </div>
+            <!-- EDIT KATA TESTIMONI DI SINI -->
+            <p class="text-xs sm:text-sm leading-relaxed italic flex-grow text-slate-600 dark:text-slate-400">"Kurikulum Manajemen di Fakultas Ekonomi dan Bisnis sangat relevan dengan industri digital saat ini. Relasi kampus dengan industri luar biasa kuat."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+    ======================================================================
+    [TUTORIAL-FAQ] - TANYA JAWAB
+    - Cari tag <span class="font-bold..."> untuk mengubah Pertanyaan
+    - Cari tag <p class="text-xs..."> di bawahnya untuk mengubah Jawaban
+    ====================================================================== 
+    -->
+    <section id="faq" class="py-20 md:py-24 border-y relative overflow-hidden bg-white border-blue-100 dark:bg-[#0E172A] dark:border-indigo-900/50">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-10 md:mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-900 dark:text-white">Pertanyaan Sering Diajukan (FAQ)</h2>
+          <p class="text-sm md:text-base text-slate-600 dark:text-slate-400">Menjawab keraguan Anda sebelum memutuskan bergabung bersama kami.</p>
+        </div>
+
+        <div class="border-t border-b border-blue-100 dark:border-indigo-900/40">
+          
+          <!-- FAQ Item 1 -->
+          <div class="border-b last:border-b-0 border-blue-100 dark:border-indigo-900/40">
+            <button class="faq-btn w-full py-5 sm:py-6 flex justify-between items-center text-left focus:outline-none group">
+              <!-- EDIT PERTANYAAN 1 -->
+              <span class="font-bold text-sm sm:text-base md:text-lg pr-4 transition-colors group-hover:text-blue-500 text-slate-900 dark:text-white">Berapa estimasi biaya kuliah di FEB Universitas Janabadra?</span>
+              <i data-lucide="chevron-down" class="faq-icon transform transition-transform duration-300 flex-shrink-0 text-slate-600 dark:text-slate-400 w-5 h-5"></i>
+            </button>
+            <div class="faq-content overflow-hidden transition-all duration-300 ease-in-out max-h-0 opacity-0">
+              <!-- EDIT JAWABAN 1 -->
+              <p class="text-xs sm:text-sm md:text-base leading-relaxed text-slate-600 dark:text-slate-400 pb-6">Biaya pendidikan di FEB UJB sangat terjangkau dibandingkan kampus swasta lain di Yogyakarta. Pembayaran SPP sangat fleksibel dan dapat dicicil setiap semesternya untuk meringankan beban.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="border-b last:border-b-0 border-blue-100 dark:border-indigo-900/40">
+            <button class="faq-btn w-full py-5 sm:py-6 flex justify-between items-center text-left focus:outline-none group">
+              <!-- EDIT PERTANYAAN 2 -->
+              <span class="font-bold text-sm sm:text-base md:text-lg pr-4 transition-colors group-hover:text-blue-500 text-slate-900 dark:text-white">Apakah tersedia jalur Beasiswa?</span>
+              <i data-lucide="chevron-down" class="faq-icon transform transition-transform duration-300 flex-shrink-0 text-slate-600 dark:text-slate-400 w-5 h-5"></i>
+            </button>
+            <div class="faq-content overflow-hidden transition-all duration-300 ease-in-out max-h-0 opacity-0">
+              <!-- EDIT JAWABAN 2 -->
+              <p class="text-xs sm:text-sm md:text-base leading-relaxed text-slate-600 dark:text-slate-400 pb-6">Tentu! Kami menerima pendaftaran melalui jalur KIP-Kuliah, Beasiswa Yayasan Janabadra, serta berbagai program beasiswa prestasi akademik maupun non-akademik lainnya.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="border-b last:border-b-0 border-blue-100 dark:border-indigo-900/40">
+            <button class="faq-btn w-full py-5 sm:py-6 flex justify-between items-center text-left focus:outline-none group">
+              <!-- EDIT PERTANYAAN 3 -->
+              <span class="font-bold text-sm sm:text-base md:text-lg pr-4 transition-colors group-hover:text-blue-500 text-slate-900 dark:text-white">Apakah ada kelas untuk karyawan atau pekerja?</span>
+              <i data-lucide="chevron-down" class="faq-icon transform transition-transform duration-300 flex-shrink-0 text-slate-600 dark:text-slate-400 w-5 h-5"></i>
+            </button>
+            <div class="faq-content overflow-hidden transition-all duration-300 ease-in-out max-h-0 opacity-0">
+              <!-- EDIT JAWABAN 3 -->
+              <p class="text-xs sm:text-sm md:text-base leading-relaxed text-slate-600 dark:text-slate-400 pb-6">Ada. Kami menyediakan Kelas Eksekutif/Karyawan dengan jadwal sore/malam hari agar Anda tetap bisa berkarir sambil menyelesaikan pendidikan sarjana atau magister.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="border-b last:border-b-0 border-blue-100 dark:border-indigo-900/40">
+            <button class="faq-btn w-full py-5 sm:py-6 flex justify-between items-center text-left focus:outline-none group">
+              <!-- EDIT PERTANYAAN 4 -->
+              <span class="font-bold text-sm sm:text-base md:text-lg pr-4 transition-colors group-hover:text-blue-500 text-slate-900 dark:text-white">Bagaimana dengan prospek kerja program studi Bisnis Digital?</span>
+              <i data-lucide="chevron-down" class="faq-icon transform transition-transform duration-300 flex-shrink-0 text-slate-600 dark:text-slate-400 w-5 h-5"></i>
+            </button>
+            <div class="faq-content overflow-hidden transition-all duration-300 ease-in-out max-h-0 opacity-0">
+              <!-- EDIT JAWABAN 4 -->
+              <p class="text-xs sm:text-sm md:text-base leading-relaxed text-slate-600 dark:text-slate-400 pb-6">Sangat menjanjikan. Lulusan dipersiapkan untuk menjadi Startup Founder, Digital Marketing Specialist, Data Analyst, dan E-commerce Strategist yang saat ini paling dicari perusahaan.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-10">
+           <p class="text-sm text-slate-600 dark:text-slate-400">Punya pertanyaan lain?</p>
+           <!-- EDIT LINK WHATSAPP UNTUK TANYA LAINNYA (Ganti angka 6285... di href) -->
+           <a href="https://wa.me/6285777114350" target="_blank" rel="noreferrer" class="inline-block mt-3 text-blue-500 font-bold hover:underline">Tanya Langsung via WhatsApp Admin</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 
+  ======================================================================
+  [TUTORIAL-FOOTER] - BAGIAN PALING BAWAH (ALAMAT & KONTAK)
+  - Cari tag <address> untuk mengganti Alamat dan Nomor Telepon.
+  - Cari href="..." di bagian Tautan Penting untuk mengganti link Instagram, dll.
+  ====================================================================== 
+  -->
+  <footer class="relative py-16 md:py-20 overflow-hidden transition-colors bg-white dark:bg-[#0E172A]">
+    <div class="max-w-5xl mx-auto px-4 text-center relative z-10 pt-10">
+      
+      <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold mb-4 md:mb-6 tracking-tight text-balance text-slate-900 dark:text-white">
+        Raih Karir Impianmu Bersama Kami.
+      </h2>
+      <p class="text-sm sm:text-base mb-10 md:mb-12 max-w-2xl mx-auto px-2 text-balance text-slate-600 dark:text-slate-400">
+        Jangan ragu mengambil keputusan penting. Bergabunglah dengan Fakultas Ekonomi dan Bisnis Universitas Janabadra sekarang juga.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row justify-center gap-4 md:gap-5 mb-16 md:mb-20">
+        <a href="https://pmb.janabadra.ac.id/" target="_blank" rel="noreferrer" class="w-full sm:w-auto px-8 py-3.5 bg-blue-600 text-white font-semibold rounded-md hover:bg-blue-700 transition-colors text-sm md:text-base shadow-md">
+          Daftar Sekarang
+        </a>
+        <!-- EDIT LINK WHATSAPP TOMBOL FOOTER DI SINI (Ganti 6285...) -->
+        <a href="https://wa.me/6285777114350?text=Halo%20Kak!%20%F0%9F%91%8B%20Saya%20lihat%20website%20*Fakultas%20Ekonomi%20dan%20Bisnis%20Universitas%20Janabadra%20Yogyakarta*.%20Boleh%20minta%20brosur%20dan%20informasi%20biaya%20kuliah?%20Makasih!%20%E2%9C%A8" target="_blank" rel="noreferrer" class="w-full sm:w-auto px-8 py-3.5 border font-semibold rounded-md transition-colors text-sm md:text-base flex items-center justify-center gap-2 bg-white text-slate-800 border-blue-300 hover:bg-blue-50 shadow-sm dark:bg-[#0F172A] dark:text-white dark:border-indigo-900/50 dark:hover:bg-[#1E293B]">
+           Hubungi Admisi
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 text-left border-t pt-10 md:pt-12 border-blue-100 dark:border-indigo-900/40">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-8 h-8 rounded-md bg-blue-600 flex items-center justify-center font-bold text-white text-xs shadow-sm">UJB</div>
+            <div class="font-bold tracking-tight flex flex-col justify-center text-slate-900 dark:text-white">
+              <span class="text-xs md:text-sm leading-tight">Fakultas Ekonomi dan Bisnis</span>
+              <span class="text-blue-500 text-[10px] md:text-xs">Universitas Janabadra</span>
+            </div>
+          </div>
+          <p class="text-xs md:text-sm mb-4 leading-relaxed text-slate-600 dark:text-slate-400">
+            <strong>Fakultas Ekonomi dan Bisnis Universitas Janabadra Yogyakarta</strong>. Kampus swasta terkemuka di Jogja sejak 1958.
+          </p>
+        </div>
+        
+        <nav aria-label="Footer Kontak">
+          <h4 class="font-bold mb-4 text-slate-900 dark:text-white">Informasi Kampus</h4>
+          <address class="text-xs md:text-sm space-y-2 not-italic text-slate-600 dark:text-slate-400">
+            <!-- EDIT ALAMAT DAN NO TELP DI SINI -->
+            <p>Jl. Tentara Rakyat Mataram No.55-57, Bumijo, Yogyakarta 55231</p>
+            <p>Telepon: <a href="tel:0274561039" class="hover:text-blue-500 transition-colors">(0274) 561039</a></p>
+          </address>
+        </nav>
+
+        <nav aria-label="Tautan Akademik">
+          <h4 class="font-bold mb-4 text-slate-900 dark:text-white">Tautan Penting</h4>
+          <ul class="text-xs md:text-sm space-y-2 text-slate-600 dark:text-slate-400">
+            <!-- EDIT TAUTAN (LINK) DI SINI -->
+            <li><a href="https://pmb.janabadra.ac.id" target="_blank" rel="noreferrer" class="hover:text-blue-500 transition-colors">Portal PMB Mahasiswa Baru</a></li>
+            <li><a href="https://janabadra.ac.id" target="_blank" rel="noreferrer" class="hover:text-blue-500 transition-colors">Website Resmi Universitas</a></li>
+          </ul>
+        </nav>
+      </div>
+      
+      <div class="mt-12 pt-6 border-t text-xs md:text-sm text-center flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 border-blue-100 dark:border-indigo-900/40">
+        <p>&copy; <script>document.write(new Date().getFullYear())</script> Fakultas Ekonomi dan Bisnis Universitas Janabadra Yogyakarta.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 
+  ======================================================================
+  [TUTORIAL-WA] - TOMBOL WHATSAPP MELAYANG DI KANAN BAWAH
+  - Cari tag href="https://wa.me/..." dan ganti angka 6285... dengan nomor HP Anda.
+  ====================================================================== 
+  -->
+  <div class="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-50 group">
+    <div class="absolute right-20 top-1/2 -translate-y-1/2 bg-white text-slate-800 text-sm font-bold py-2.5 px-4 rounded-lg shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap flex items-center gap-2 border border-slate-100">
+      Tanya Info Kuliah & Biaya! 👋
+      <div class="absolute right-[-5px] top-1/2 -translate-y-1/2 w-3 h-3 bg-white transform rotate-45 border-r border-t border-slate-100"></div>
+    </div>
+    
+    <!-- EDIT NOMOR WHATSAPP MELAYANG DI SINI -->
+    <a href="https://wa.me/6285777114350?text=Halo%20Kak!%20%F0%9F%91%8B%20Saya%20lihat%20website%20*Fakultas%20Ekonomi%20dan%20Bisnis%20Universitas%20Janabadra%20Yogyakarta*.%20Boleh%20minta%20brosur%20dan%20informasi%20biaya%20kuliah?%20Makasih!%20%E2%9C%A8" target="_blank" rel="noreferrer" class="relative flex items-center justify-center w-14 h-14 md:w-16 md:h-16 bg-[#25D366] text-white rounded-full shadow-lg hover:bg-[#20bd5a] hover:scale-105 transition-all duration-300" aria-label="Chat WhatsApp Pendaftaran">
+      <div class="absolute inset-0 bg-[#25D366] rounded-full animate-ping opacity-20"></div>
+      <svg fill="currentColor" viewBox="0 0 24 24" class="w-8 h-8 md:w-9 md:h-9 relative z-10">
+        <path d="M12.031 21.365h-.01a11.137 11.137 0 0 1-5.69-1.558l-.408-.242-4.238 1.111 1.134-4.133-.266-.423A11.155 11.155 0 0 1 12.042.879 11.14 11.14 0 0 1 23.166 12.01 11.144 11.144 0 0 1 12.03 21.365zm-5.46-4.041l.298.176a9.236 9.236 0 0 0 5.15 1.543h.008a9.24 9.24 0 0 0 9.227-9.24A9.235 9.235 0 0 0 12.04 2.81 9.24 9.24 0 0 0 2.812 12.042c0 1.632.427 3.223 1.238 4.62l.194.336-.671 2.45 2.508-.658zM17.18 14.19c-.282-.14-1.666-.822-1.924-.916-.258-.094-.446-.14-.633.14-.188.282-.727.917-.891 1.105-.164.187-.328.21-.61.07-.281-.14-1.188-.438-2.262-1.393-.836-.743-1.4-1.662-1.564-1.943-.164-.281-.018-.434.123-.574.127-.126.281-.328.422-.492.14-.164.188-.281.282-.468.093-.188.046-.352-.024-.492-.07-.14-.633-1.528-.867-2.09-.228-.548-.46-.474-.633-.483-.163-.008-.351-.008-.538-.008s-.492.07-.75.35c-.258.282-.984.962-.984 2.345s1.008 2.72 1.148 2.907c.14.188 1.984 3.03 4.805 4.248.672.29 1.196.463 1.605.592.675.215 1.289.185 1.77.112.538-.082 1.666-.68 1.9-1.336.234-.657.234-1.22.164-1.337-.07-.117-.258-.187-.54-.327z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- JAVASCRIPT UNTUK INTERAKTIVITAS -->
+  <script>
+    // Render Icons
+    lucide.createIcons();
+
+    // Dark Mode Toggle Functionality
+    const htmlEl = document.documentElement;
+    const themeToggles = document.querySelectorAll('.theme-toggle');
+
+    themeToggles.forEach(toggle => {
+      toggle.addEventListener('click', () => {
+        htmlEl.classList.toggle('dark');
+        
+        // Memperbarui tampilan ikon pada semua tombol toggle
+        themeToggles.forEach(btn => {
+          const sunIcon = btn.querySelector('[data-lucide="sun"]');
+          const moonIcon = btn.querySelector('[data-lucide="moon"]');
+          
+          if (htmlEl.classList.contains('dark')) {
+            sunIcon.classList.remove('hidden');
+            sunIcon.classList.add('block');
+            moonIcon.classList.add('hidden');
+            moonIcon.classList.remove('block');
+          } else {
+            sunIcon.classList.add('hidden');
+            sunIcon.classList.remove('block');
+            moonIcon.classList.remove('hidden');
+            moonIcon.classList.add('block');
+          }
+        });
+      });
+    });
+
+    // Mobile Menu Toggle Functionality
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function toggleMenu() {
+      mobileMenu.classList.toggle('-translate-y-full');
+      mobileMenu.classList.toggle('opacity-0');
+      mobileMenu.classList.toggle('-z-10');
+      mobileMenu.classList.toggle('z-40');
+      
+      iconOpen.classList.toggle('hidden');
+      iconOpen.classList.toggle('block');
+      iconClose.classList.toggle('hidden');
+      iconClose.classList.toggle('block');
+    }
+
+    menuBtn.addEventListener('click', toggleMenu);
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('-translate-y-full')) {
+          toggleMenu();
+        }
+      });
+    });
+
+    // FAQ Accordion Functionality
+    const faqBtns = document.querySelectorAll('.faq-btn');
+    
+    faqBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        
+        // Cek jika sedang terbuka, maka tutup
+        if (content.classList.contains('max-h-96')) {
+          content.classList.remove('max-h-96', 'pb-6', 'opacity-100');
+          content.classList.add('max-h-0', 'opacity-0');
+          icon.classList.remove('rotate-180', 'text-blue-500');
+        } else {
+          // Tutup semua konten yang terbuka lebih dulu
+          document.querySelectorAll('.faq-content').forEach(el => {
+            el.classList.remove('max-h-96', 'pb-6', 'opacity-100');
+            el.classList.add('max-h-0', 'opacity-0');
+          });
+          document.querySelectorAll('.faq-icon').forEach(el => {
+            el.classList.remove('rotate-180', 'text-blue-500');
+          });
+          
+          // Buka yang baru di-klik
+          content.classList.remove('max-h-0', 'opacity-0');
+          content.classList.add('max-h-96', 'pb-6', 'opacity-100');
+          icon.classList.add('rotate-180', 'text-blue-500');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
